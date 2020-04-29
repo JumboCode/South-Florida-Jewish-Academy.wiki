@@ -1,1 +1,1 @@
-A sidebar
+Welcome! Click the links to the above pages to understand more about the application.
