@@ -1,1 +1,1 @@
-Welcome! Click the links to the above pages to understand more about the application.
+Welcome! Click the links and dropdown on the above pages to understand more about the application.
