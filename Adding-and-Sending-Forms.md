@@ -8,4 +8,8 @@ Form management can be accessed under the "Form Management" tab. From there, cli
 
 Here, the header has two text boxes: the name, and the school year. The enter the name of the form, as well as the school year that the form belongs to. This is used for categorization later on.
 
-Next, drag certain elements from the "toolbox" at the right hand side of the screen. Once you drag one to the center box, you can edit particular elements using the /Users/lawrencechan/Desktop/Screen Shot 2020-05-31 at 1.47.40 PM.png
+Next, drag certain elements from the "toolbox" at the right hand side of the screen. Once you drag one to the center box, you can edit particular elements using the pencil icon that appears after hovering. Most frequently, you will use: Header Text, Paragraph, Dropdown, Multiple Choice, Text Input, Number Input, and Multi-line Input. You will see options that correspond with the different toolbox items. Eg. the multiple choice option allows you to add corresponding items to a particular list for parents to select from. 
+
+# Known bugs (can be updated)
+* Date 'Read-only' crashes the website -- do not click this!
+* 'File Attachment' and 'Camera' are not supported
