@@ -1,0 +1,2 @@
+## Forms tab
+Here, you will see a list of forms associated with the selected student. You can click on the 'tags' available at the top of the forms to select certain forms to see. Clicking on a form will redirect to the form preview page. More information about the form preview page can be found by click ing
