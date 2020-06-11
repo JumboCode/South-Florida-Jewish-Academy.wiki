@@ -11,4 +11,7 @@ You can upload documents by choosing them via the 'Choose File' Button and then 
 * Delete files by clicking the trash can icon in the row of the file to delete
 
 ## Edit Student Info tab
-You can edit information belonging to the students under the 'Edit Student Info' tab
+You can edit information belonging to the students under the 'Edit Student Info' tab. Click the 'Update' button to save the changes.
+
+## Resend Forms tab
+You can also elect to resend a particular form. Here, you'll see a list of forms that mirror the same forms you see on the form management page. Forms already sent to the parents of the students are pre-selected. You cannot recall these forms. Click on the checkbox of a form to add that form to the student. You can also add a specific message to that form by clicking the comment icon next to the form name and also add a specific message to the whole resend form request sent to the parent. =
